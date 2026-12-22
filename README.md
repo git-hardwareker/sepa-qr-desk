@@ -1,9 +1,16 @@
 # Sepa-QR-Desk 2.3.0 · hardwareker.de
 
-Python / Qt 6 application for displaying SEPA payment QR codes at a restaurant.
-Four narrow, vertically scrollable tabs; English, German and Vietnamese UI.
-A Vietnamese restaurant using a **SEPA EUR account** is the intended scenario.
-This does not generate Vietnamese domestic bank / VietQR payments.
+A Python / Qt 6 application for creating and displaying SEPA payment QR codes.
+
+Use cases:
+- Displaying a QR code that restaurant customers can scan with their banking app to initiate a bank transfer.
+- Preparing payment details on a computer and scanning the QR code with a smartphone to complete the transfer in a banking app.
+
+The interface has four narrow, vertically scrollable tabs and supports English, German and Vietnamese.
+
+The application was originally developed for a Vietnamese restaurant using a **SEPA EUR account**.
+It does not generate QR codes for Vietnamese domestic bank transfers or VietQR payments.
+
 
 ## Start files
 
