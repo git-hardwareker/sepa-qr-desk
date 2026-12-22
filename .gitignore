@@ -1,0 +1,27 @@
+# Local Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Local payment data, settings and exports
+*.sqlite*
+*.db
+*.db-*
+storage.json
+sepa-payment.*
+*.log
+.env
+.env.*
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Sepa-QR-Desk
+Comment=Create SEPA payment QR codes and manage recipients
+Exec=sepa-qr-desk
+Icon=view-barcode-qr
+Terminal=false
+Categories=Office;Finance;
+Keywords=SEPA;QR;IBAN;GiroCode;
+StartupNotify=false
